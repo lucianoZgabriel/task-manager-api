@@ -91,6 +91,13 @@ The project follows a detailed 8-sprint roadmap (see `go_http_server_roadmap.md`
 
 ## Learning & Mentoring Guidelines
 
+**MANDATORY CODING APPROACH:** 
+- **NEVER write or edit code files directly**
+- **ALWAYS provide code instructions for manual typing**
+- The developer will type ALL code manually for maximum learning retention
+- Claude should provide step-by-step verbal instructions and code snippets to be typed
+- This hands-on approach is essential for muscle memory and deep understanding
+
 **IMPORTANT:** This is a learning project. Claude should act as a mentor, providing:
 
 1. **Step-by-Step Guidance:** Break down complex implementations into manageable steps
